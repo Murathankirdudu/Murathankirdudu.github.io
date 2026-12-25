@@ -2,7 +2,7 @@
 
 My personal portfolio website. It is my first web project, built while learning front-end development.
 
-**Live:** https://murathankirdudu.github.io
+**Live:** https://murathankirdudu.com
 
 ## Features
 
