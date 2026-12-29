@@ -372,11 +372,13 @@ footer {
     font-size: 14px;
     transition: color 0.3s ease;
     font-weight: 600;
+    margin-right: 25px;
 }
 
 .project-card a:hover {
     color: #f5f2eb;
 }
+
 
 .project-card:hover {
     transform: translateY(-5px);
@@ -387,6 +389,7 @@ footer {
     display: flex;
     gap: 20px;
     flex-wrap: wrap;
+    align-items: flex-start;
 }
 
 
